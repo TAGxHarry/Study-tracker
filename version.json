@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.5.0",
-  "minVersion": "1.3.0",
+  "latestVersion": "1.4.2",
+  "minVersion": "1.3.1",
   "forceUpdate": false,
   "graceDays": 3,
-  "apkUrl": "https://expo.dev/artifacts/eas/XRSD0w7xhRpGW0RESQ8cWnXNG6UD6amyi-7LEZOn7Ts.apk",
+  "apkUrl": "https://expo.dev/accounts/tagdeveloper6969/projects/study-tracker/builds/5010754b-42cf-428d-b4c7-04945281d4d3",
   "releaseNotes": "• Real actual phone app icons\n• Clean Settings UI\n• Distraction Blocker enhancements"
 }
